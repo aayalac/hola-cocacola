@@ -35,6 +35,9 @@ cargo build --examples
 | 15 | `while`, `let`                         | [15_while_let.rs](examples/15_while_let.rs) |
 | 16 | `for`                                  | [16_for.rs](examples/16_for.rs) |
 | 17 | `range`, `..`                          | [17_range.rs](examples/17_range.rs) |
+| 18 | `while`,                               | [18_ejercicio_while.rs](examples/18_ejercicio_while.rs) |
+| 19 | `loop`,                                | [19_ejercicio_loop.rs](examples/19_ejercicio_loop.rs) |
+| 20 | `range`,                               | [20_ejercicio_rangos.rs](examples/20_ejercicio_rangos.rs) |
 ## Agregar un tema nuevo
 
 1. Crea `examples/NN_nombre_del_tema.rs` (siguiente número, en snake_case).
