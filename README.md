@@ -38,7 +38,10 @@ cargo build --examples
 | 18 | `while`,                               | [18_ejercicio_while.rs](examples/18_ejercicio_while.rs) |
 | 19 | `loop`,                                | [19_ejercicio_loop.rs](examples/19_ejercicio_loop.rs) |
 | 20 | `range`,                               | [20_ejercicio_rangos.rs](examples/20_ejercicio_rangos.rs) |
-## Agregar un tema nuevo
+| 21 | `llamado a funciones`,                 | [21_funciones.rs](examples/21_funciones.rs) |
+| 22 | `fn`,`for`                             | [22_funciones_rango.rs](examples/22_funciones_rango.rs) |
+| 23 | `fn`,`match`, `some`                   | [23_funciones_match.rs](examples/23_funciones_match.rs) |
+
 
 1. Crea `examples/NN_nombre_del_tema.rs` (siguiente número, en snake_case).
 2. Escribe un `fn main() { ... }` dentro.
