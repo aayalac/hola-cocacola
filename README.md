@@ -43,6 +43,9 @@ cargo build --examples
 | 23 | `fn`,`match`, `some`                   | [23_funciones_match.rs](examples/23_funciones_match.rs) |
 | 24 | `impl`                                 | [24_implementaciones.rs](examples/24_implementaciones.rs) |
 | 25 | `let`                                  | [25_funciones_anonimas.rs](examples/25_funciones_anonimas.rs) |
+| 26 | `let`                                  | [26_closures.rs](examples/26_closures.rs) |
+| 27 | `let`                                  | [27_closures_2.rs](examples/27_closures_2.rs) |
+| 26 | `let`                                  | [28_closures_3.rs](examples/28_closures_3.rs) |
 
 
 
