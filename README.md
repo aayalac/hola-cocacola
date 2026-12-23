@@ -47,6 +47,8 @@ cargo build --examples
 | 27 | Captura por movimiento con `move` en closures          | [27_closures_2.rs](examples/27_closures_2.rs) |
 | 28 | Closures como parámetros y función `procesar_lista`    | [28_closures_3.rs](examples/28_closures_3.rs) |
 | 29 | Funciones de orden superior y composición de funciones | [29_funciones_orden_superior.rs](examples/29_funciones_orden_superior.rs) |
+| 30 | iterar con `ìter()`| [30_iterador.rs](examples/30_iterador.rs) |
+| 29 | iterar con `into_ìter()` | [31_iterador_1.rs](examples/31_iterador_2.rs) |
 
 
 
